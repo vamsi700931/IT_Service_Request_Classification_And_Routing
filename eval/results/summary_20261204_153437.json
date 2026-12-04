@@ -1,0 +1,22 @@
+[
+  {
+    "prompt_id": "IT_CATEGORY_CLASSIFIER",
+    "prompt_version": "1.1.0",
+    "provider": "groq",
+    "model": "openai/gpt-oss-20b",
+    "task": "classifier",
+    "cases_total": 21,
+    "cases_evaluated": 21,
+    "cases_skipped": 0,
+    "first_pass_schema_valid": 21,
+    "first_pass_schema_valid_rate": 1.0,
+    "after_repair_schema_valid": 21,
+    "after_repair_schema_valid_rate": 1.0,
+    "mean_field_accuracy": 0.9762,
+    "exact_match_rate": 0.9524,
+    "latency_p50_ms": 17655.74,
+    "latency_p95_ms": 19644.82,
+    "mean_prompt_tokens": 2324.19,
+    "mean_completion_tokens": 130.38
+  }
+]

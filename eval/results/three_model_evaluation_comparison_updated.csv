@@ -1,0 +1,13 @@
+Task,Prompt version,Model,Provider,First-pass schema validity (%),After-repair schema validity (%),Mean field accuracy (%),Exact-match rate (%),P50 latency (sec),P95 latency (sec),Mean prompt tokens,Mean completion tokens,Cases evaluated,Cases skipped
+Extractor,1.3.0,GPT-OSS 20B,Groq,100.0,100.0,54.5,0.0,28.01,30.05,3552.0,279.43,21,0
+Extractor,1.3.0,Qwen2.5 1.5B,Ollama local,95.24,95.24,37.78,0.0,14.39,19.45,3618.76,119.33,21,0
+Extractor,1.3.0,DeepSeek-R1 1.5B,Ollama local,71.43,71.43,42.22,0.0,48.5,63.49,3495.14,383.05,21,0
+Category Classifier,1.1.0,GPT-OSS 20B,Groq,100.0,100.0,97.62,95.24,17.66,19.64,2324.19,130.38,21,0
+Category Classifier,1.1.0,Qwen2.5 1.5B,Ollama local,66.67,71.43,73.33,53.33,12.06,46.1,3248.14,137.38,21,0
+Category Classifier,1.1.0,DeepSeek-R1 1.5B,Ollama local,80.95,90.48,78.95,63.16,41.45,115.53,2795.05,475.0,21,0
+Priority Classifier,1.0.0,GPT-OSS 20B,Groq,94.12,100.0,67.65,58.82,13.52,18.72,1836.12,158.53,17,4
+Priority Classifier,1.1.0,Qwen2.5 1.5B,Ollama local,88.24,94.12,75.0,68.75,9.89,48.59,2072.18,117.41,17,4
+Priority Classifier,1.1.0,DeepSeek-R1 1.5B,Ollama local,64.71,88.24,56.67,40.0,40.72,110.79,2535.0,571.76,17,4
+Team Recommender,1.0.0,GPT-OSS 20B,Groq,100.0,100.0,100.0,100.0,11.49,12.94,"1,530",133.65,17,4
+Team Recommender,1.0.0,Qwen2.5 1.5B,Ollama local,100.0,100.0,94.12,88.24,8.13,13.9,1461.94,85.24,17,4
+Team Recommender,1.0.0,DeepSeek-R1 1.5B,Ollama local,23.53,64.71,90.91,81.82,83.4,112.28,2904.65,753.94,17,4

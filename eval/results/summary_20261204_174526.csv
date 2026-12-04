@@ -1,0 +1,2 @@
+prompt_id,prompt_version,provider,model,task,cases_total,cases_evaluated,cases_skipped,first_pass_schema_valid,first_pass_schema_valid_rate,after_repair_schema_valid,after_repair_schema_valid_rate,mean_field_accuracy,exact_match_rate,latency_p50_ms,latency_p95_ms,mean_prompt_tokens,mean_completion_tokens
+IT_PRIORITY_CLASSIFIER,1.1.0,ollama,qwen2.5:1.5b,priority,21,17,4,15,0.8823529411764706,16,0.9411764705882353,0.75,0.6875,9887.3,48585.93,2072.18,117.41

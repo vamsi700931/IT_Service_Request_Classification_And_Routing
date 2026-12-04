@@ -1,0 +1,2 @@
+prompt_id,prompt_version,provider,model,task,cases_total,cases_evaluated,cases_skipped,first_pass_schema_valid,first_pass_schema_valid_rate,after_repair_schema_valid,after_repair_schema_valid_rate,mean_field_accuracy,exact_match_rate,latency_p50_ms,latency_p95_ms,mean_prompt_tokens,mean_completion_tokens
+IT_CATEGORY_CLASSIFIER,1.1.0,ollama,qwen2.5:1.5b,classifier,21,21,0,14,0.6666666666666666,15,0.7142857142857143,0.7333,0.5333,12063.19,46104.27,3248.14,137.38

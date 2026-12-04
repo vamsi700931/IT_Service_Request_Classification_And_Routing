@@ -1,0 +1,2 @@
+prompt_id,prompt_version,provider,model,task,cases_total,cases_evaluated,cases_skipped,first_pass_schema_valid,first_pass_schema_valid_rate,after_repair_schema_valid,after_repair_schema_valid_rate,mean_field_accuracy,exact_match_rate,latency_p50_ms,latency_p95_ms,mean_prompt_tokens,mean_completion_tokens
+IT_CATEGORY_CLASSIFIER,1.1.0,ollama,deepseek-r1:1.5b,classifier,21,21,0,17,0.8095238095238095,19,0.9047619047619048,0.7895,0.6316,41449.85,115529.42,2795.05,475

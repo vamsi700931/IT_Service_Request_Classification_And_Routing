@@ -1,0 +1,22 @@
+[
+  {
+    "prompt_id": "IT_REQUEST_EXTRACTOR",
+    "prompt_version": "1.3.0",
+    "provider": "groq",
+    "model": "qwen/qwen3.8-27b",
+    "task": "extractor",
+    "cases_total": 5,
+    "cases_evaluated": 5,
+    "cases_skipped": 0,
+    "first_pass_schema_valid": 1,
+    "first_pass_schema_valid_rate": 0.2,
+    "after_repair_schema_valid": 1,
+    "after_repair_schema_valid_rate": 0.2,
+    "mean_field_accuracy": 0.6667,
+    "exact_match_rate": 0.0,
+    "latency_p50_ms": 22976.31,
+    "latency_p95_ms": 41469.57,
+    "mean_prompt_tokens": 3785.5,
+    "mean_completion_tokens": 924.5
+  }
+]

@@ -1,0 +1,2 @@
+prompt_id,prompt_version,provider,model,task,cases_total,cases_evaluated,cases_skipped,first_pass_schema_valid,first_pass_schema_valid_rate,after_repair_schema_valid,after_repair_schema_valid_rate,mean_field_accuracy,exact_match_rate,latency_p50_ms,latency_p95_ms,mean_prompt_tokens,mean_completion_tokens
+IT_REQUEST_EXTRACTOR,1.3.0,groq,openai/gpt-oss-20b,extractor,21,21,0,21,1.0,21,1.0,0.545,0.0,28010.62,30052.33,3552,279.43

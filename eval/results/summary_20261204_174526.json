@@ -1,0 +1,22 @@
+[
+  {
+    "prompt_id": "IT_PRIORITY_CLASSIFIER",
+    "prompt_version": "1.1.0",
+    "provider": "ollama",
+    "model": "qwen2.5:1.5b",
+    "task": "priority",
+    "cases_total": 21,
+    "cases_evaluated": 17,
+    "cases_skipped": 4,
+    "first_pass_schema_valid": 15,
+    "first_pass_schema_valid_rate": 0.8823529411764706,
+    "after_repair_schema_valid": 16,
+    "after_repair_schema_valid_rate": 0.9411764705882353,
+    "mean_field_accuracy": 0.75,
+    "exact_match_rate": 0.6875,
+    "latency_p50_ms": 9887.3,
+    "latency_p95_ms": 48585.93,
+    "mean_prompt_tokens": 2072.18,
+    "mean_completion_tokens": 117.41
+  }
+]

@@ -1,0 +1,2 @@
+prompt_id,prompt_version,provider,model,task,cases_total,cases_evaluated,cases_skipped,first_pass_schema_valid,first_pass_schema_valid_rate,after_repair_schema_valid,after_repair_schema_valid_rate,mean_field_accuracy,exact_match_rate,latency_p50_ms,latency_p95_ms,mean_prompt_tokens,mean_completion_tokens
+IT_PRIORITY_CLASSIFIER,1.0.0,groq,openai/gpt-oss-20b,priority,21,17,4,16,0.9411764705882353,17,1.0,0.6765,0.5882,13519.2,18722.71,1836.12,158.53

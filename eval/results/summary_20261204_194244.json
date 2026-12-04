@@ -1,0 +1,22 @@
+[
+  {
+    "prompt_id": "IT_TEAM_RECOMMENDER",
+    "prompt_version": "1.0.0",
+    "provider": "ollama",
+    "model": "deepseek-r1:1.5b",
+    "task": "recommender",
+    "cases_total": 21,
+    "cases_evaluated": 17,
+    "cases_skipped": 4,
+    "first_pass_schema_valid": 4,
+    "first_pass_schema_valid_rate": 0.23529411764705882,
+    "after_repair_schema_valid": 11,
+    "after_repair_schema_valid_rate": 0.6470588235294118,
+    "mean_field_accuracy": 0.9091,
+    "exact_match_rate": 0.8182,
+    "latency_p50_ms": 83399.53,
+    "latency_p95_ms": 112277.66,
+    "mean_prompt_tokens": 2904.65,
+    "mean_completion_tokens": 753.94
+  }
+]

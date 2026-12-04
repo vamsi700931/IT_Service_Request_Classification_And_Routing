@@ -1,0 +1,22 @@
+[
+  {
+    "prompt_id": "IT_REQUEST_EXTRACTOR",
+    "prompt_version": "1.3.0",
+    "provider": "ollama",
+    "model": "deepseek-r1:1.5b",
+    "task": "extractor",
+    "cases_total": 1,
+    "cases_evaluated": 1,
+    "cases_skipped": 0,
+    "first_pass_schema_valid": 0,
+    "first_pass_schema_valid_rate": 0.0,
+    "after_repair_schema_valid": 0,
+    "after_repair_schema_valid_rate": 0.0,
+    "mean_field_accuracy": null,
+    "exact_match_rate": null,
+    "latency_p50_ms": 268550.44,
+    "latency_p95_ms": 268550.44,
+    "mean_prompt_tokens": 7261,
+    "mean_completion_tokens": 898
+  }
+]

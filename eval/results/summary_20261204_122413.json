@@ -1,0 +1,22 @@
+[
+  {
+    "prompt_id": "IT_REQUEST_EXTRACTOR",
+    "prompt_version": "1.0.0",
+    "provider": "ollama",
+    "model": "qwen3:8b",
+    "task": "extractor",
+    "cases_total": 2,
+    "cases_evaluated": 2,
+    "cases_skipped": 0,
+    "first_pass_schema_valid": 0,
+    "first_pass_schema_valid_rate": 0.0,
+    "after_repair_schema_valid": 2,
+    "after_repair_schema_valid_rate": 1.0,
+    "mean_field_accuracy": 0.1667,
+    "exact_match_rate": 0.0,
+    "latency_p50_ms": 482621.62,
+    "latency_p95_ms": 651636.98,
+    "mean_prompt_tokens": 4706.5,
+    "mean_completion_tokens": 303
+  }
+]

@@ -1,0 +1,22 @@
+[
+  {
+    "prompt_id": "IT_CATEGORY_CLASSIFIER",
+    "prompt_version": "1.1.0",
+    "provider": "ollama",
+    "model": "qwen2.5:1.5b",
+    "task": "classifier",
+    "cases_total": 21,
+    "cases_evaluated": 21,
+    "cases_skipped": 0,
+    "first_pass_schema_valid": 14,
+    "first_pass_schema_valid_rate": 0.6666666666666666,
+    "after_repair_schema_valid": 15,
+    "after_repair_schema_valid_rate": 0.7142857142857143,
+    "mean_field_accuracy": 0.7333,
+    "exact_match_rate": 0.5333,
+    "latency_p50_ms": 12063.19,
+    "latency_p95_ms": 46104.27,
+    "mean_prompt_tokens": 3248.14,
+    "mean_completion_tokens": 137.38
+  }
+]
