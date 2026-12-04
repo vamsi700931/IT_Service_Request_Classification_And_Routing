@@ -1,0 +1,55 @@
+.venv/
+.idea/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+.env
+eval/results/*
+!eval/results/.gitkeep
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# IDE
+.idea/
+.vscode/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs and temporary files
+*.log
+*.tmp
+*.bak
+*.backup
+
+# Model files and caches
+*.gguf
+*.safetensors
+*.bin
+.cache/
+huggingface_cache/
+ollama_models/
+
+# Local test/cache output
+.pytest_cache/
+.mypy_cache/
+.coverage
+htmlcov/

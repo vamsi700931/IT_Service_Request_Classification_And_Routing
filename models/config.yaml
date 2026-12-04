@@ -1,0 +1,21 @@
+# Model/provider configuration represented by the retained evaluation.
+# Prompt YAML model_variants remain the runtime source of truth.
+models:
+  - provider: groq
+    model: openai/gpt-oss-20b
+    role: reference_comparison
+    execution: hosted
+    quantization: not_recorded_in_retained_evaluation
+    hardware: provider_managed_not_disclosed_in_retained_evaluation
+  - provider: ollama
+    model: qwen2.5:1.5b
+    role: local_comparison
+    execution: local
+    quantization: not_recorded_in_retained_evaluation
+    hardware: user_local_hardware_details_not_recorded
+  - provider: ollama
+    model: deepseek-r1:1.5b
+    role: local_comparison
+    execution: local
+    quantization: not_recorded_in_retained_evaluation
+    hardware: user_local_hardware_details_not_recorded
